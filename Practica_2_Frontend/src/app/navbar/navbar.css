@@ -1,0 +1,96 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Estilos del header */
+        .custom-header {
+            background-color: #fafafadc;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            border-bottom: 1px solid #e5e7eb;
+            font: bold;
+            font-family: "Helvetica Geneva",sans-serif ;
+        }
+
+        .header-container {
+            max-width: 1280px; /* equivalente a max-w-7xl */
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+
+        /* Padding responsivo */
+        @media (min-width: 640px) {
+            .header-container {
+                padding-left: 1.5rem;
+                padding-right: 1.5rem;
+            }
+        }
+        @media (min-width: 1024px) {
+            .header-container {
+                padding-left: 2rem;
+                padding-right: 2rem;
+            }
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 82px; /* h-16 */
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-title {
+            font-size: 1.25rem; /* text-xl */
+            font-weight: 900;
+            color: #111827; /* gray-900 */
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1rem; /* space-x-4 */
+        }
+
+        .nav-item-group {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem; /* space-x-2 */
+        }
+
+        .nav-link {
+            font-size: 0.875rem; /* text-sm */
+            font-weight: 900;
+            text-decoration: none;
+        }
+
+        .nav-link-gray {
+            color: #134461; /* gray-700 */
+        }
+
+        .nav-link-gray:hover {
+            color: #151e31;
+        }
+
+        .nav-link-red {
+            color: #36ac40; /* red-700 */
+        }
+
+        .nav-link-red:hover {
+            color: #20661d;
+        }
+
+        .nav-link-purple{
+            color: #4b1985;
+        }
+
+        .nav-link-purple:hover{
+            color:#250e3f;
+        }

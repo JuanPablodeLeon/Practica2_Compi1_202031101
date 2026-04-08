@@ -1,0 +1,48 @@
+<app-navbar></app-navbar>
+<!-- *ngIf="showDashboard" -->
+<main class="container" >
+  <!-- Título -->
+  <div class="header">
+    <h2>Dashboard de Analizador Sintactico LL1
+    </h2>
+  </div>
+
+  <!-- Tarjetas -->
+  <div class="cards">
+
+    <div class="card" >
+      <div class="icon blue">
+        <i class="bi bi-arrow-up-circle"></i>
+      </div>
+      <h3>Creacion de Producciones</h3>
+      <p>
+        Sube un archivo o de forma manual crea producciones
+      </p>
+      <span class="link">Ir →</span>
+    </div>
+
+    <div class="card" >
+      <div class="icon green">
+        <i class="bi bi-arrow-right-square"></i>
+      </div>
+      <h3>Usar Prodiucciones</h3>
+      <p>
+        Poder usar producciones previamente aceptadas
+      </p>
+      <span class="link">Ir →</span>
+    </div>
+
+    <div class="card" (click)="goToInfo()">
+      <div class="icon purple">
+        <i class="bi bi-info-circle"></i>
+      </div>
+      <h3>Información</h3>
+      <p>
+        Consulta información importante sobre el sistema.
+      </p>
+      <span class="link">Ir →</span>
+    </div>
+
+  </div>
+</main>
+

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información del Desarrollador</title>
+    <!-- Bootstrap 5 CSS + Icons (opcional) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Barra de navegación fija (Bootstrap fixed-top) -->
+    <div class="fixed-top">
+        <app-navbar></app-navbar>
+    </div>
+
+
+    <!-- Contenido principal -->
+    <div class="developer-wrapper">
+        <div class="card-container">
+            <!-- Tarjeta con efecto hover -->
+            <div class="bg-white rounded-4 shadow-lg overflow-hidden hover-scale">
+                <!-- Encabezado degradado -->
+                <div class="gradient-header text-white">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="icon-bg-light">
+                            <i class="fas fa-code fs-3"></i>
+                        </div>
+                        <div>
+                            <h1 class="fs-2 fw-bold mb-0">Información del Desarrollador</h1>
+                            <p class="text-blue-light mb-0">Practica 2 - Compi1 </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contenido principal -->
+                <div class="p-4 p-md-5">
+                    <!-- Sección de información personal -->
+                    <div class="mb-custom">
+                        <h2 class="fs-4 fw-semibold text-dark mb-4 d-flex align-items-center gap-2">
+                            <i class="fas fa-user-circle text-primary"></i> Datos Personales
+                        </h2>
+                        <div class="info-list">
+                            <!-- Nombre -->
+                            <div class="d-flex">
+                                <div class="icon-circle bg-blue-soft">
+                                    <i class="fas fa-signature text-primary"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <p class="small text-secondary mb-0">Nombre completo</p>
+                                    <p class="fs-5 fw-semibold text-dark mb-0">Juan Pablo de León Miranda</p>
+                                </div>
+                            </div>
+                            <!-- Carnet -->
+                            <div class="d-flex">
+                                <div class="icon-circle bg-green-soft">
+                                    <i class="fas fa-id-card text-success"></i>
+                                </div>
+                                <div class="ms-3">
+                                    <p class="small text-secondary mb-0">Carnet</p>
+                                    <p class="fs-5 fw-semibold text-dark mb-0">202031101</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Sección del repositorio / documentación -->
+                    <div>
+                        <h2 class="fs-4 fw-semibold text-dark mb-4 d-flex align-items-center gap-2">
+                            <i class="fas fa-code-branch text-purple-500" style="color: #8b5cf6;"></i> Link a la Documentación
+                        </h2>
+                        <div class="bg-light rounded-3 p-3 border border-secondary border-opacity-25">
+                            <div class="d-flex">
+                                <i class="fab fa-github fs-2 text-dark me-3"></i>
+                                <div class="w-100">
+                                    <p class="small text-secondary mb-0">Enlace al repositorio en GitHub</p>
+                                    <a href="https://github.com/JuanPablodeLeon/Practica2_Compi1_202031101" 
+                                       target="_blank" 
+                                       class="text-primary fw-semibold text-break">
+                                        https://github.com/JuanPablodeLeon/Practica2_Compi1_202031101
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+ body {
+     background-color: #f3f4f6;
+     /* equivalente a bg-gray-100 */
+     min-height: 100vh;
+ }
+
+ /* Contenedor principal para centrar la tarjeta */
+ .developer-wrapper {
+     padding-top: 4rem;
+     /* equivalente a pt-16 (64px) */
+     min-height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding-left: 1.5rem;
+     padding-right: 1.5rem;
+ }
+
+ /* Tarjeta con efecto hover scale */
+ .hover-scale {
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
+
+ .hover-scale:hover {
+     transform: scale(1.02);
+     box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+ }
+
+ /* Encabezado degradado (reemplaza bg-gradient-to-r) */
+ .gradient-header {
+     background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+     /* de blue-500 a purple-600 */
+     padding: 1.5rem;
+     border-radius: 1rem 1rem 0 0;
+ }
+
+ /* Fondo semitransparente para el ícono */
+ .icon-bg-light {
+     background-color: rgba(255, 255, 255, 0.2);
+     width: 3rem;
+     height: 3rem;
+     border-radius: 9999px;
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+ }
+
+ /* Texto azul claro personalizado */
+ .text-blue-light {
+     color: #bfdbfe;
+     /* equivalente a text-blue-100 */
+ }
+
+ /* Tamaños personalizados para íconos circulares (h-10 w-10) */
+ .icon-circle {
+     width: 2.5rem;
+     height: 2.5rem;
+     border-radius: 9999px;
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     flex-shrink: 0;
+ }
+
+ /* Fondo azul claro con opacidad (bg-blue-100) */
+ .bg-blue-soft {
+     background-color: rgba(59, 130, 246, 0.1);
+ }
+
+ /* Fondo verde claro (bg-green-100) */
+ .bg-green-soft {
+     background-color: rgba(34, 197, 94, 0.1);
+ }
+
+ /* Espaciado entre elementos de lista (space-y-4) */
+ .info-list {
+     display: flex;
+     flex-direction: column;
+     gap: 1rem;
+ }
+
+ /* Para mantener el ancho máximo de Tailwind max-w-2xl (672px) */
+ .card-container {
+     max-width: 672px;
+     width: 100%;
+     margin: 0 auto;
+ }
+
+ /* Ajuste de márgenes */
+ .mb-custom {
+     margin-bottom: 2rem;
+     /* equivalente a mb-8 */
+ }
