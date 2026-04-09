@@ -1,0 +1,79 @@
+<app-navbar></app-navbar>
+<div class="def-container">
+  <h2 class="def-title">Definición de Gramática Wison</h2>
+
+  <!-- Fila nombre + cargar archivo -->
+  <div class="def-top-row">
+    <div class="def-nombre-group">
+      <label class="def-label" for="nombreInput">Nombre del analizador</label>
+      <input
+        id="nombreInput"
+        class="def-input"
+        type="text"
+        [(ngModel)]="nombreArchivo"
+        placeholder="Ej: mi_gramatica"
+      />
+    </div>
+
+    <div class="def-file-group">
+      <label class="def-label">Cargar archivo .wison</label>
+      <label class="def-file-btn">
+        <i class="bi bi-upload"></i> Seleccionar archivo
+        <input type="file" accept=".wison,.txt" (change)="cargarArchivo($event)" hidden />
+      </label>
+    </div>
+  </div>
+
+  <!-- Editor de texto -->
+  <div class="def-editor-wrap">
+    <label class="def-label">Estructura Wison</label>
+    <textarea
+      class="def-editor"
+      [(ngModel)]="contenido"
+      placeholder="Escribe aquí tu estructura Wison o carga un archivo..."
+      spellcheck="false"
+    ></textarea>
+  </div>
+
+  <!-- Botones -->
+  <div class="def-actions">
+    <button class="def-btn def-btn-primary" (click)="verificar()" [disabled]="cargando">
+      <i class="bi bi-check-circle"></i>
+      {{ cargando ? 'Verificando...' : 'Verificar' }}
+    </button>
+    <button class="def-btn def-btn-secondary" (click)="limpiar()">
+      <i class="bi bi-trash"></i> Limpiar
+    </button>
+  </div>
+
+  <!-- Mensaje de éxito -->
+  <div class="def-exito" *ngIf="mensajeExito">
+    {{ mensajeExito }}
+  </div>
+
+  <!-- Lista de errores -->
+  <div class="def-errores" *ngIf="errores.length > 0">
+    <h3 class="def-errores-titulo">
+      <i class="bi bi-exclamation-triangle-fill"></i>
+      Se encontraron {{ errores.length }} error(es):
+    </h3>
+    <table class="def-errores-tabla">
+      <thead>
+        <tr>
+          <th>Tipo</th>
+          <th>Mensaje</th>
+          <th>Línea</th>
+          <th>Columna</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let e of errores">
+          <td><span class="def-badge" [class]="'def-badge-' + e.tipo?.toLowerCase()">{{ e.tipo }}</span></td>
+          <td>{{ e.mensaje }}</td>
+          <td>{{ e.linea }}</td>
+          <td>{{ e.columna }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

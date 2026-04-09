@@ -1,6 +1,8 @@
 {
   "dependencies": {
     "bootstrap": "^5.3.8",
-    "bootstrap-icons": "^1.13.1"
+    "bootstrap-icons": "^1.13.1",
+    "d3-graphviz": "^5.6.0",
+    "jison": "^0.4.18"
   }
 }

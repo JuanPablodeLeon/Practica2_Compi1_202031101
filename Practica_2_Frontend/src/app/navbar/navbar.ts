@@ -15,6 +15,14 @@ export class Navbar {
     this.router.navigate(['/']);
   }
 
+  goToCreacion(){
+    this.router.navigate(['/definicion']);
+  }
+
+  goToUso(){
+    this.router.navigate(['/eleccion-uso']);
+  }
+
   goToInfo() {
     this.router.navigate(['/info-personal']);
   }

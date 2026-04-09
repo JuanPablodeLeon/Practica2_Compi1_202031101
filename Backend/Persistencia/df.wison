@@ -1,0 +1,182 @@
+{
+  "lex": {
+    "rules": [
+      [
+        "Una_A",
+        "return '$_Una_A';"
+      ],
+      [
+        "Mas",
+        "return '$_Mas';"
+      ],
+      [
+        "Punto",
+        "return '$_Punto';"
+      ],
+      [
+        "P_Ab",
+        "return '$_P_Ab';"
+      ],
+      [
+        "P_Ce",
+        "return '$_P_Ce';"
+      ],
+      [
+        "FIN",
+        "return '$_FIN';"
+      ],
+      [
+        "NUMERO",
+        "return '$_NUMERO';"
+      ],
+      [
+        "NUMEROS",
+        "return '$_NUMEROS';"
+      ],
+      [
+        "NUMEROS_2",
+        "return '$_NUMEROS_2';"
+      ],
+      [
+        "NUMEROS_3",
+        "return '$_NUMEROS_3';"
+      ]
+    ]
+  },
+  "bnf": {
+    "%_S": [
+      "%_Prod_A $_FIN"
+    ],
+    "%_Prod_A": [
+      "$_P_Ab %_Prod_B $_P_Ce"
+    ],
+    "%_Prod_B": [
+      "%_Prod_C %_Prod_B'"
+    ],
+    "%_Prod_C": [
+      "$_Una_A $_Mas $_Una_A"
+    ],
+    "%_Prod_B'": [
+      "%_Prod_C %_Prod_B'",
+      ""
+    ]
+  },
+  "meta": {
+    "inicial": "%_S",
+    "terminales": [
+      "$_Una_A",
+      "$_Mas",
+      "$_Punto",
+      "$_P_Ab",
+      "$_P_Ce",
+      "$_FIN",
+      "$_NUMERO",
+      "$_NUMEROS",
+      "$_NUMEROS_2",
+      "$_NUMEROS_3"
+    ],
+    "noTerminales": [
+      "%_Prod_A",
+      "%_Prod_B",
+      "%_Prod_B'",
+      "%_Prod_C",
+      "%_S"
+    ],
+    "producciones": {
+      "%_S": [
+        "%_Prod_A $_FIN"
+      ],
+      "%_Prod_A": [
+        "$_P_Ab %_Prod_B $_P_Ce"
+      ],
+      "%_Prod_B": [
+        "%_Prod_C %_Prod_B'"
+      ],
+      "%_Prod_C": [
+        "$_Una_A $_Mas $_Una_A"
+      ],
+      "%_Prod_B'": [
+        "%_Prod_C %_Prod_B'",
+        "&"
+      ]
+    },
+    "primeros": {
+      "%_Prod_A": [
+        "$_P_Ab"
+      ],
+      "%_Prod_B": [
+        "$_Una_A"
+      ],
+      "%_Prod_B'": [
+        "&",
+        "$_Una_A"
+      ],
+      "%_Prod_C": [
+        "$_Una_A"
+      ],
+      "%_S": [
+        "$_P_Ab"
+      ]
+    },
+    "siguientes": {
+      "%_Prod_A": [
+        "$_FIN"
+      ],
+      "%_Prod_B": [
+        "$_P_Ce"
+      ],
+      "%_Prod_B'": [
+        "$_P_Ce"
+      ],
+      "%_Prod_C": [
+        "$_Una_A"
+      ],
+      "%_S": [
+        "$"
+      ]
+    },
+    "tablaM": {
+      "%_Prod_A": {
+        "$_FIN": null,
+        "$_P_Ab": "%_Prod_A -> $_P_Ab %_Prod_B $_P_Ce",
+        "$_P_Ce": null,
+        "$_Una_A": null,
+        "$_Mas": null,
+        "$": null
+      },
+      "%_Prod_B": {
+        "$_FIN": null,
+        "$_P_Ab": null,
+        "$_P_Ce": null,
+        "$_Una_A": "%_Prod_B -> %_Prod_C %_Prod_B'",
+        "$_Mas": null,
+        "$": null
+      },
+      "%_Prod_B'": {
+        "$_FIN": null,
+        "$_P_Ab": null,
+        "$_P_Ce": "%_Prod_B' -> &",
+        "$_Una_A": "%_Prod_B' -> %_Prod_C %_Prod_B'",
+        "$_Mas": null,
+        "$": null
+      },
+      "%_Prod_C": {
+        "$_FIN": null,
+        "$_P_Ab": null,
+        "$_P_Ce": null,
+        "$_Una_A": "%_Prod_C -> $_Una_A $_Mas $_Una_A",
+        "$_Mas": null,
+        "$": null
+      },
+      "%_S": {
+        "$_FIN": null,
+        "$_P_Ab": "%_S -> %_Prod_A $_FIN",
+        "$_P_Ce": null,
+        "$_Una_A": null,
+        "$_Mas": null,
+        "$": null
+      }
+    }
+  },
+  "visualizacion": "<div id=\"jstree_producciones\"><ul><li data-jstree='{\"opened\":true}'><b>Gramática LL(1)</b><ul><li data-jstree='{\"opened\":true}'>%_Prod_A<ul><li>$_P_Ab %_Prod_B $_P_Ce</li></ul></li><li data-jstree='{\"opened\":true}'>%_Prod_B<ul><li>%_Prod_C %_Prod_B'</li></ul></li><li data-jstree='{\"opened\":true}'>%_Prod_B'<ul><li>%_Prod_C %_Prod_B'</li><li>ε</li></ul></li><li data-jstree='{\"opened\":true}'>%_Prod_C<ul><li>$_Una_A $_Mas $_Una_A</li></ul></li><li data-jstree='{\"opened\":true}'>%_S<ul><li>%_Prod_A $_FIN</li></ul></li></ul></li></ul></div>"
+}

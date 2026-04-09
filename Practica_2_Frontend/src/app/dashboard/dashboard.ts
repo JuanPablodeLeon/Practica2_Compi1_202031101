@@ -12,12 +12,12 @@ import { Navbar } from '../navbar/navbar';
 export class Dashboard {
   constructor(private router: Router){}
 
-  goToUpload() {
-    this.router.navigate(['/cargar-xml']);
+  goToCreacion(){
+    this.router.navigate(['/definicion']);
   }
 
-  goToConfigs() {
-    this.router.navigate(['/ver-configs']);
+  goToUso(){
+    this.router.navigate(['/eleccion-uso']);
   }
 
   goToInfo() {
